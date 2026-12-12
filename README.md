@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Panagiotis</h1>
 
-<h3 align="center">AI/ML Engineer | Research & Engineering</h3>
+<h3 align="center">AI/ML Engineer | Computer Vision, LLMs & Agentic AI</h3>
 
 <p align="center">
   Building intelligent systems for real-world applications.
