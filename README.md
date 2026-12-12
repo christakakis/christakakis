@@ -19,19 +19,17 @@
 
 I'm an AI/ML Engineer based in Thessaloniki, Greece, with 3+ years of professional experience developing AI solutions across research and real-world applications.
 
-- 🎓 MSc in Artificial Intelligence & Data Analytics
-- 🎓 MSc in Robotics, STEAM & New Technologies in Education
+- 🎓 Holder of two MSc degrees in Artificial Intelligence & Data Analytics and Robotics & STEAM Technologies
 - 🎓 BSc in Applied Informatics
 - 💼 Former AI/ML Engineer & Project Manager at CERTH
 - 📄 15+ scientific publications and 2 Best Paper Awards
-- 🔬 Interested in Applied AI, Computer Vision, Generative AI and Agentic Systems
 - 🪪 [Click Here](https://christakakis.github.io/cv/Panagiotis_Christakakis_CV.pdf) to see my CV
 
 ## Technical interests
 
 - Machine Learning & Deep Learning
 - Computer Vision & Image Understanding
-- Generative AI & Large Language Models
+- GenAI & LLMs
 - Retrieval-Augmented Generation (RAGs)
 - AI Agents & Multi-Agent Systems
 - Robotics & Intelligent Systems
