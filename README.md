@@ -19,9 +19,9 @@
 
 I'm an AI/ML Engineer based in Thessaloniki, Greece, with 3+ years of professional experience developing AI solutions across research and real-world applications.
 
-- 🎓 Holder of two MSc degrees in Artificial Intelligence & Data Analytics and Robotics & STEAM Technologies
+- 🎓 MSc in Artificial Intelligence & Data Analytics
+- 🎓 MSc in Robotics, STEAM & New Technologies in Education
 - 🎓 BSc in Applied Informatics
-- 💼 Former AI/ML Engineer & Project Manager at CERTH
 - 📄 15+ scientific publications and 2 Best Paper Awards
 - 🪪 [Click Here](https://christakakis.github.io/cv/Panagiotis_Christakakis_CV.pdf) to see my CV
 
